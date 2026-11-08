@@ -1,1 +1,1 @@
-Yet another 0.1x programmer
+Part time programmer, full time procrastinator.
